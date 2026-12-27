@@ -275,7 +275,7 @@
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: var(--aic-chip);
+  background: var(--aic-provider-disc, var(--aic-chip));
   box-shadow: 0 0 0 2px var(--aic-accent);
 }
 
